@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.svg">
+<title>Five of Me</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#000;color:#eee;font:16px/1.4 system-ui,sans-serif}
+canvas{display:block;outline:none;touch-action:none}
+#load{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;background:#0b111c}
+progress{width:min(280px,70vw);accent-color:#6fb0ff}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="load" role="status"><span id="msg">Loading Five of Me</span><progress id="bar"></progress></div>
+<script src="../engine/godot.js"></script>
+<script>
+const load = document.getElementById('load'), msg = document.getElementById('msg'), bar = document.getElementById('bar');
+function fail(e) { console.error(e); bar.remove(); msg.textContent = 'This game could not start: ' + (e && e.message || e) + '. Try the latest Chrome, Edge, Firefox or Safari on a computer.'; }
+const missing = typeof Engine === 'undefined' ? ['the game engine file'] : Engine.getMissingFeatures({ threads: false });
+if (missing.length) fail('missing ' + missing.join(', '));
+else new Engine({ args: [], executable: '../engine/godot', mainPack: 'game.pck', canvasResizePolicy: 2, focusCanvas: true,
+  fileSizes: { '../engine/godot.wasm': 32012415, 'game.pck': 205136 } })
+  .startGame({ onProgress(c, t) { if (t > 0) { bar.max = t; bar.value = c; } } })
+  .then(() => { load.remove(); document.getElementById('canvas').focus(); }, fail);
+</script>
+</body>
+</html>

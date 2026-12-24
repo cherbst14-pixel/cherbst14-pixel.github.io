@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#e8ac1c"/>
+  <path d="M64 14 L95 21 L117 45 L121 76 L106 105 L78 121 L47 120 L20 103 L7 73 L12 44 L34 21 Z" fill="#2e7d7a"/>
+  <g fill="#26242b" opacity="0.350">
+    <circle cx="87.0" cy="3.0" r="1"/>
+    <circle cx="93.0" cy="3.0" r="1"/>
+    <circle cx="99.0" cy="3.0" r="1"/>
+    <circle cx="105.0" cy="3.0" r="1"/>
+    <circle cx="111.0" cy="3.0" r="1"/>
+    <circle cx="117.0" cy="3.0" r="1"/>
+    <circle cx="123.0" cy="3.0" r="1"/>
+    <circle cx="96.0" cy="7.8" r="1"/>
+    <circle cx="102.0" cy="7.8" r="1"/>
+    <circle cx="108.0" cy="7.8" r="1"/>
+    <circle cx="114.0" cy="7.8" r="1"/>
+    <circle cx="120.0" cy="7.8" r="1"/>
+    <circle cx="126.0" cy="7.8" r="1"/>
+    <circle cx="99.0" cy="12.6" r="1"/>
+    <circle cx="105.0" cy="12.6" r="1"/>
+    <circle cx="111.0" cy="12.6" r="1"/>
+    <circle cx="117.0" cy="12.6" r="1"/>
+    <circle cx="123.0" cy="12.6" r="1"/>
+    <circle cx="102.0" cy="17.4" r="1"/>
+    <circle cx="108.0" cy="17.4" r="1"/>
+    <circle cx="114.0" cy="17.4" r="1"/>
+    <circle cx="120.0" cy="17.4" r="1"/>
+    <circle cx="126.0" cy="17.4" r="1"/>
+    <circle cx="105.0" cy="22.2" r="1"/>
+    <circle cx="111.0" cy="22.2" r="1"/>
+    <circle cx="117.0" cy="22.2" r="1"/>
+    <circle cx="123.0" cy="22.2" r="1"/>
+    <circle cx="108.0" cy="27.0" r="1"/>
+    <circle cx="114.0" cy="27.0" r="1"/>
+    <circle cx="120.0" cy="27.0" r="1"/>
+    <circle cx="126.0" cy="27.0" r="1"/>
+    <circle cx="111.0" cy="31.8" r="1"/>
+    <circle cx="117.0" cy="31.8" r="1"/>
+    <circle cx="123.0" cy="31.8" r="1"/>
+    <circle cx="120.0" cy="36.6" r="1"/>
+    <circle cx="126.0" cy="36.6" r="1"/>
+    <circle cx="123.0" cy="41.4" r="1"/>
+    <circle cx="126.0" cy="46.2" r="1"/>
+  </g>
+  <path d="M42 66 L8 48 L4 68 L14 84 L40 82 Z M86 66 L118 44 L125 64 L115 82 L88 82 Z" fill="#f3e9d2"/>
+  <path d="M12 56 L36 72 M10 70 L34 76 M116 53 L92 71 M118 67 L94 76" fill="none" stroke="#26242b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 110 L74 110 L66 124 Z" fill="#26242b"/>
+  <g transform="translate(3 2)">
+    <path d="M42 44 L88 42 Q98 58 97 78 Q94 101 77 112 L53 113 Q36 103 32 79 Q31 60 42 44 Z" fill="#c4452d"/>
+  </g>
+  <path d="M42 44 L88 42 Q98 58 97 78 Q94 101 77 112 L53 113 Q36 103 32 79 Q31 60 42 44 Z" fill="#e8ac1c"/>
+  <path d="M32 79 L97 77 Q96 84 93 91 L36 93 Q33 87 32 79 Z M42 104 L87 102.500 Q82 109 77 112 L53 113 Q47 109.500 42 104 Z" fill="#26242b"/>
+  <g fill="#26242b" opacity="0.350">
+    <circle cx="80.0" cy="44.0" r="1"/>
+    <circle cx="84.0" cy="44.0" r="1"/>
+    <circle cx="88.0" cy="44.0" r="1"/>
+    <circle cx="82.0" cy="47.2" r="1"/>
+    <circle cx="86.0" cy="47.2" r="1"/>
+    <circle cx="84.0" cy="50.4" r="1"/>
+    <circle cx="88.0" cy="50.4" r="1"/>
+    <circle cx="82.0" cy="53.6" r="1"/>
+    <circle cx="86.0" cy="53.6" r="1"/>
+    <circle cx="90.0" cy="53.6" r="1"/>
+    <circle cx="84.0" cy="56.8" r="1"/>
+    <circle cx="88.0" cy="56.8" r="1"/>
+    <circle cx="86.0" cy="60.0" r="1"/>
+    <circle cx="90.0" cy="60.0" r="1"/>
+    <circle cx="84.0" cy="63.2" r="1"/>
+    <circle cx="88.0" cy="63.2" r="1"/>
+    <circle cx="92.0" cy="63.2" r="1"/>
+    <circle cx="86.0" cy="66.4" r="1"/>
+    <circle cx="90.0" cy="66.4" r="1"/>
+    <circle cx="94.0" cy="66.4" r="1"/>
+    <circle cx="88.0" cy="69.6" r="1"/>
+    <circle cx="92.0" cy="69.6" r="1"/>
+    <circle cx="86.0" cy="72.8" r="1"/>
+  </g>
+  <path d="M58 72 L68 71 L73 68" fill="none" stroke="#26242b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 50 L94 47 L94 52 L88 65 L73 66 L67 54 L62 54 L57 67 L42 67 L35 55 Z" fill="#26242b"/>
+  <path d="M43 54 L49 53.700 L46 61 Z M74 52.500 L80 52.200 L77 59.500 Z" fill="#9cc4bc"/>
+  <g transform="translate(3 2)">
+    <path d="M18 40 L40 34 L43 12 L62 15 L82 9 L88 32 L112 34 L104 44 L66 48 L28 47 Z" fill="#2e7d7a"/>
+  </g>
+  <path d="M18 40 L40 34 L43 12 L62 15 L82 9 L88 32 L112 34 L104 44 L66 48 L28 47 Z" fill="#26242b"/>
+  <path d="M41 27 L86.500 23 L88.500 32 L40 36 Z" fill="#c4452d"/>
+</svg>

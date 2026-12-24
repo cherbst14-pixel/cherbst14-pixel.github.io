@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.svg">
+<title>Lantern</title>
+<meta name="description" content="A roguelite where your light is your health, your clock and your money.">
+<meta property="og:title" content="Lantern">
+<meta property="og:description" content="A roguelite where your light is your health, your clock and your money.">
+<meta property="og:image" content="https://cherbst14-pixel.github.io/games/shots/lantern.jpg">
+<style>
+html,body{margin:0;height:100%}
+body{display:flex;flex-direction:column;background:#0f0d0c;color:#f3efe6;font:15px/1.3 system-ui,sans-serif}
+header{display:flex;align-items:center;gap:16px;padding:0 12px;min-height:44px}
+header a,header button{color:inherit;background:none;border:0;font:inherit;padding:12px 6px;cursor:pointer;text-decoration:none}
+header a:hover,header button:hover{color:#f0a24a}
+:focus-visible{outline:2px solid #f0a24a;outline-offset:-4px}
+header p{margin:0 auto;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#touch{display:none;margin:0;padding:10px 16px;background:#f0a24a;color:#15120d}
+@media (hover:none) and (pointer:coarse){#touch{display:block}header p{display:none}header button{margin-left:auto}}
+iframe{flex:1;border:0;width:100%;min-height:0;background:#000}
+</style>
+</head>
+<body>
+<header><a href="../">← All games</a><p>WASD move, mouse aim, hold click to swing, Space dash, E shrine</p><button id="fs">Full screen</button></header>
+<p id="touch">Lantern needs a keyboard, so open this link on a computer to play it.</p>
+<iframe id="game" src="play.html" title="Lantern" allow="autoplay; fullscreen"></iframe>
+<script>
+const f = document.getElementById('game');
+f.addEventListener('load', () => f.contentWindow.focus());
+const b = document.getElementById('fs');
+if (!f.requestFullscreen) b.hidden = true;
+b.addEventListener('click', () => { f.requestFullscreen().catch(() => {}); f.contentWindow.focus(); });
+</script>
+</body>
+</html>

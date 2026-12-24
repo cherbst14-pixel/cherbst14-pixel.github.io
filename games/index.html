@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Con's Small Games</title>
+<meta name="description" content="Small games by Con. Free, in your browser, nothing to install.">
+<meta property="og:title" content="Con's Small Games">
+<meta property="og:description" content="Free, in your browser, nothing to install.">
+<meta property="og:image" content="https://cherbst14-pixel.github.io/games/shots/greg-is-not-bees.jpg">
+<link rel="icon" href="greg-is-not-bees/icon.svg">
+<style>
+@font-face{font-family:Slab;src:url(AlfaSlabOne-Regular.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f4e9d2;color:#26242b;font:17px/1.45 system-ui,sans-serif}
+header,ul,footer{max-width:1180px;margin:0 auto;padding:0 24px}
+header{padding-top:48px;padding-bottom:28px}
+h1,h2{font-family:Slab,Rockwell,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,7vw,76px);color:#c4452d}
+header p{margin:12px 0 0;font-size:19px}
+ul{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:36px 28px}
+li{grid-column:span 3}
+li:first-child{grid-column:1/-1}
+a{display:block;color:inherit;text-decoration:none}
+img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:3px solid #26242b;background:#26242b}
+li:first-child img{aspect-ratio:21/9;object-position:50% 60%}
+h2{font-size:28px;margin:14px 0 4px}
+li:first-child h2{font-size:clamp(30px,4.4vw,46px)}
+a p{margin:0;max-width:52ch}
+small{display:block;margin-top:6px;font-size:15px;color:#1f5f5d}
+a:hover h2{color:#c4452d}a:hover img{border-color:#c4452d}
+a:focus-visible{outline:3px solid #1f5f5d;outline-offset:6px}
+li:first-child:nth-last-child(4){grid-column:span 3}li:first-child:nth-last-child(4) img{aspect-ratio:16/9}li:first-child:nth-last-child(4) h2{font-size:28px}
+footer{padding-top:52px;padding-bottom:48px;font-size:15px}
+footer a{display:inline;text-decoration:underline}
+@media(max-width:720px){li,li:first-child:nth-last-child(4){grid-column:1/-1}header{padding-top:32px}}
+</style>
+</head>
+<body>
+<header><h1>Con's Small Games</h1><p>Pick one and play it here. Best on a computer with a keyboard.</p></header>
+<main><ul>
+<li><a href="greg-is-not-bees/"><img src="shots/greg-is-not-bees.jpg" width="1280" height="720" alt=""><h2>Greg Is Not Bees</h2><p>Greg is 300 bees in a trench coat. Walk him to his 9:00 promotion meeting without anyone noticing.</p><small>1 player. Keyboard.</small></a></li>
+<li><a href="out-by-dawn/"><img src="shots/out-by-dawn.jpg" width="1280" height="720" alt=""><h2>Out By Dawn</h2><p>One of you is the haunted house. Everyone else has until 6 AM to banish it.</p><small>1 to 4 players online, bots fill in. Keyboard and mouse.</small></a></li>
+<li><a href="lantern/"><img src="shots/lantern.jpg" width="1280" height="720" alt=""><h2>Lantern</h2><p>Go down an endless pit. Your light is your health, your clock and your money.</p><small>1 player. Keyboard and mouse.</small></a></li>
+<li><a href="five-of-me/"><img src="shots/five-of-me.jpg" width="1280" height="720" alt=""><h2>Five of Me</h2><p>Every round rewinds, and your past selves fight beside you.</p><small>1 player against bots. Keyboard and mouse.</small></a></li>
+</ul></main>
+<footer>Some of these run on Godot Engine (<a href="engine/LICENSE.txt">license</a>, <a href="engine/COPYRIGHT.txt">third-party notices</a>).</footer>
+</body>
+</html>
